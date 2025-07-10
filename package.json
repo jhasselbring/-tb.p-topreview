@@ -1,0 +1,12 @@
+{
+  "name": "@tb.p/topreview",
+  "version": "1.0.0",
+  "description": "CLI to create preview mp4s using ffmpeg",
+  "bin": {
+    "topreview": "bin/topreview.js"
+  },
+  "dependencies": {},
+  "keywords": ["cli", "ffmpeg", "mp4", "preview"],
+  "author": "",
+  "license": "MIT"
+} 
