@@ -6,7 +6,20 @@
     "topreview": "bin/topreview.js"
   },
   "dependencies": {},
-  "keywords": ["cli", "ffmpeg", "mp4", "preview"],
+  "keywords": [
+    "cli",
+    "ffmpeg",
+    "mp4",
+    "preview"
+  ],
   "author": "",
-  "license": "MIT"
-} 
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jhasselbring/topreview.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jhasselbring/topreview/issues"
+  },
+  "homepage": "https://github.com/jhasselbring/topreview#readme"
+}
